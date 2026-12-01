@@ -1,6 +1,6 @@
 # Car Price Prediction — HW1 (BASE)
 
-**[Открыть приложение Streamlit](https://car-price-prediction-yqjbcwaixs5ltwfuhbtz4r.streamlit.app)**
+**[Открыть приложение Streamlit](https://car-price-prediction-gaoy9rapmkupphplvjxdx7.streamlit.app)**
 
 Учебный проект: предсказание стоимости подержанных автомобилей.
 
